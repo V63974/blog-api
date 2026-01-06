@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<script>
+    if (!localStorage.getItem("token")) {
+        window.location.href = "index.html";
+    }
+</script>
+
+
+<div class="navbar">
+    <h2>Blog Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="content">
+    <button class="primary-btn" onclick="goToCreatePost()">+ Create Post</button>
+
+    <div id="posts" class="post-container">
+        <!-- Posts will load here -->
+    </div>
+</div>
+
+<script src="/js/dashboard.js"></script>
+</body>
+</html>
